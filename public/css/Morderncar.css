@@ -1,0 +1,747 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: "Kdam Thmor Pro", sans-serif;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    background-color: white;
+}
+.navbar{
+    background-color: red;
+    position: sticky;
+    top: 0px;
+    z-index: 1;
+    padding-top: 15px;
+    padding-bottom: 15px;
+   
+}
+.bar-color{
+    background-color: red;
+    border: 3px white solid;
+    border-radius: 5px;
+    width: fit-content;
+    padding: 5px 12px;
+    display: block;
+}
+.bar-color span{
+    font-size: 20px;
+    color: white;
+}
+.dark-mode .bar-color{
+    background-color: red;
+    border: 3px rgb(50, 50, 50) solid;
+}
+.dark-mode .bar-color span{
+    color: rgb(50, 50, 50);
+}
+.logo{
+    width: 150px;
+    height: 150px;
+    margin-bottom: -60px;
+    margin-top: -60px;
+}
+.dark-mode {
+    background-color: rgb(50, 50, 50);
+}
+.text-colorlist{
+    color: black;
+    margin-left: 16px;
+}
+.text-colorlist:hover{
+    text-decoration: none;
+    color: black;
+}
+.dark-mode .text-colorlist{
+    color: white;
+}
+.text-color{
+    color: white;
+    margin-left: 16px;
+}
+.text-color:hover{
+    text-decoration: none;
+    color: rgb(50, 50, 50);
+}
+.dark-mode .text-color{
+    color: black;  
+}
+.dark-mode .text-color:hover{
+    color: rgb(184, 184, 184);  
+}
+.back-history{
+    margin-top: -0.5px;
+    background-color: white;
+    color: rgb(50, 50, 50);
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+.dark-mode .back-history{
+    background-color: rgb(50, 50, 50);
+    color: white;
+}
+.rounded-circle{
+    margin-top: -0.5px;
+    background-color: white;
+    color: rgb(50, 50, 50);
+    border: none;
+    width: 40px;
+    height: 40px;
+}
+
+.dark-mode .rounded-circle{
+    display: none;
+}
+.moon{
+    display: none;
+}
+.dark-mode .moon{
+    background-color: rgb(50, 50, 50);
+    color: white;
+    display: block;
+    border: none;
+    width: 40px;
+    height: 40px;
+}
+.search{
+    background-color: white;
+    border: none;
+}
+.search::placeholder{
+    color: rgb(50, 50, 50);
+}
+.search:focus{
+    background-color: white;
+    border: none;
+}
+.dark-mode .search{
+    
+    background-color: rgb(50, 50, 50);
+    color: white;
+}
+.dark-mode .search::placeholder{
+    
+    color: white;
+}
+.button{
+    background-color: white;
+    color: rgb(50, 50, 50);
+}
+.dark-mode .button{
+    background-color: rgb(50, 50, 50);
+    color: white;
+}
+
+.col-banner{
+    width: 100%;
+    height: 500px;
+}
+.col-banner a{
+    width: 100%;
+    height: 100%;
+}
+.banner{
+    width: 100%;
+    height: 100%;
+    position: relative;
+    border-radius: 10px;
+    margin-top: 32.5px;
+}
+.banner figure{
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.banner figure img{
+    width: 100%;
+    height: 100%;
+}
+.banner p{
+    position: absolute;
+    color: red;
+    text-decoration-line: unset;
+    bottom: 50px;
+    left: 30px;
+    right: 30px;
+    font-size: 30px;
+    font-weight:900;
+    text-shadow: 4.5px 3.5px 2.5px black;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    -webkit-box-orient: vertical;
+    text-overflow: ellipsis;
+    overflow: hidden;
+}
+.time p{
+    color: red;
+    font-size: 15px;
+    position: absolute;
+    left: 30px;
+    bottom: 0px;
+    text-shadow: 1.5px 1.5px 2px black;
+    font-weight: 100;
+}
+.top-top{
+    margin-top: 120px;
+}
+.Arrow_next{
+    
+    color: red;
+    font-size: 40px;
+    cursor: pointer;
+    margin-left: -50px;
+    margin-bottom: -142.5px;
+}
+.Arrow_prev{
+    
+    float: right;
+    color: red;
+    font-size: 40px;
+    cursor: pointer;
+    margin-right: -50px;
+}
+.Arrow_next_else{
+    
+    color: white;
+    font-size: 40px;
+    margin-left: -50px;
+    margin-bottom: -142.5px;
+}
+.Arrow_prev_else{
+    
+    float: right;
+    color: white;
+    font-size: 40px;
+    margin-right: -50px;
+}
+.dark-mode .Arrow_next_else{
+    color: rgb(50, 50, 50);
+}
+.dark-mode .Arrow_prev_else{
+    color: rgb(50, 50, 50);
+}
+.logo-brand{
+    height: 200.5px;
+}
+.logo-brand figure{
+    width: 200px;
+    height: 150px;
+}
+.logo-brand figure img{
+    width: 100%;
+    height: 100%;
+}
+.logo-brand p{
+    margin-top: -20px;
+    text-align: center;
+    font-size: 40px;
+}
+.dark-mode .logo-brand p{
+    color: white;
+}
+.top-top-category{
+    margin-top: 135px;
+    margin-bottom: 65px;
+}
+.Arrow_next_category{
+    
+    color: red;
+    font-size: 40px;
+    cursor: pointer;
+    margin-left: -50px;
+    margin-bottom: -85px;
+}
+.Arrow_prev_category{
+    
+    float: right;
+    color: red;
+    font-size: 40px;
+    cursor: pointer;
+    margin-right: -50px;
+}
+.Arrow_next_else_category{
+    
+    color: white;
+    font-size: 40px;
+    margin-left: -50px;
+    margin-bottom: -85px;
+}
+.Arrow_prev_else_category{
+    
+    float: right;
+    color: white;
+    font-size: 40px;
+    margin-right: -50px;
+}
+.dark-mode .Arrow_next_else_category{
+    color: rgb(50, 50, 50);
+}
+.dark-mode .Arrow_prev_else_category{
+    color: rgb(50, 50, 50);
+}
+.logo-category{
+    height: 92.5px;
+}
+.logo-category figure{
+    
+    width: 172px;
+    height: 50px;
+}
+.logo-category figure img{
+    width: 100%;
+    height: 100%;
+}
+.logo-category p{
+    margin-top: -1.5px;
+    font-size: 20px;
+    text-align: center;
+}
+.dark-mode .logo-category p{
+    color: white;
+}
+/*.logo-category figure{
+    width: 200px;
+    height: 200px;
+    background-color: blueviolet;
+}
+.logo-category figure img{
+    width: 100%;
+    height: 100%;
+}
+.logo-category p{
+    margin-top: -20px;
+    text-align: center;
+    font-size: 20px;
+}
+.Position{
+    
+    position: sticky;
+    top: 69px;
+    z-index: 1;
+    background-color: white;
+}*/
+.dark-mode .Position{
+    background-color: rgb(50, 50, 50);
+}
+.top-position{
+    margin-top: 15px;
+}
+.tag{
+    background-color: red;
+    width: fit-content;
+    padding: 10px 40px;
+    color: white;
+    border-radius: 10px;
+    font-size: 20px;
+    margin-top: 17.5px;
+}
+.dark-mode .tag{
+    color:  rgb(50, 50, 50);
+}
+.tags{
+    background-color: red;
+    width: fit-content;
+    padding: 10px 40px;
+    color: white;
+    border-radius: 10px;
+    font-size: 20px;
+    margin-bottom: -8px;
+    margin-top: -8px;
+    border: 2.5px solid darkred;
+}
+.dark-mode .tags{
+    color:  rgb(50, 50, 50);
+}
+.brand{
+    background-color: red;
+    width: fit-content;
+    padding: 10px 40px;
+    color: white;
+    border-radius: 10px;
+    font-size: 20px;
+    margin-bottom: -8px;
+    margin-top: -8px;
+    border: 2.5px solid darkred;
+}
+.dark-mode .brand{
+    color:  rgb(50, 50, 50);
+}
+.brand img{
+    width: 50px;
+    height: 40px;
+    margin-left: 5px;
+}
+.category_tags{
+    background-color: red;
+    width: fit-content;
+    padding: 10px 40px;
+    color: white;
+    border-radius: 10px;
+    font-size: 20px;
+    margin-bottom: -8px;
+    margin-top: -8px;
+    border: 2.5px solid darkred;
+}
+.dark-mode .category_tags{
+    color:  rgb(50, 50, 50);
+}
+.category_tags img{
+    width: 80px;
+    height: 40px;
+    margin-left: 5px;
+}
+.col-12 a{
+    float: right;
+    font-family: "Kdam Thmor Pro", sans-serif;
+    color: red;
+    font-size: 15px;
+    margin-top: -32.5px;
+    text-decoration: none;
+}
+.col-12 .continue{
+    float: right;
+    font-family: "Kdam Thmor Pro", sans-serif;
+    color: red;
+    font-size: 15px;
+    margin-top: -54.5px;
+    text-decoration: none;
+}
+.col-12 .back{
+    float: right;
+    font-family: "Kdam Thmor Pro", sans-serif;
+    color: red;
+    font-size: 15px;
+    margin-top: -30.5px;
+    text-decoration: none;
+}
+.color-search{
+    color: black;
+}
+.dark-mode .color-search{
+    color: white;
+}
+.col-lg-3 a{
+    text-decoration: none;
+    color: rgb(30, 30, 30);
+}
+.dark-mode .post{
+    /*box-shadow: 6px 8px 5px rgb(24, 24, 24);*/
+    background-color: rgb(50, 50, 50);
+    color: white;
+}
+.post{
+    /*box-shadow: 6px 8px 5px rgb(186, 186, 186);*/
+    background-color: white;
+    width: 100%;
+    height: 345px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+.post figure{
+    width: 100%;
+    height: 160px;
+    margin-bottom: 14px;
+    overflow: hidden;
+}
+.post figure img{
+    width: 100%;
+    height: 100%;
+}
+.post figure img:hover{
+    transform: scale(1.5);
+    transition: 1.5s;
+}
+.post figure img:not( :hover ){
+    transition: 1.5s;
+}
+.right-right{
+    float: right;
+}
+.discount{
+    color: white;
+    font-size: 15px;
+    opacity: 0;
+    transition: 1s;
+    margin-top: -29px;
+    margin-right: -0.5px;
+    padding-right: 5px;
+    width: fit-content;
+    padding-left: 30px;
+    clip-path: polygon(20% 0, 100% 0%, 100% 100%, 0% 100%);
+    background-color: red;
+    padding-bottom: 4.25px;
+    padding-top: 2.5px;
+}
+.clip-past-shadow{
+    filter: drop-shadow(3px 0px 3px black);
+}
+.category{
+    transition: 1s;
+    color: white;
+    font-size: 15px;
+    opacity: 1;
+    margin-top: -150.5px;
+    margin-left: -0.5px;
+    float: left;
+    width: fit-content;
+    padding-left: 10px;
+    padding-right: 15px;
+    clip-path: polygon(0% 0%, 90% 0%, 100% 50%, 90% 100%, 0% 100%);
+    background-color: red;
+}
+.price{
+    transition: 1s;
+    color: white;
+    font-size: 15px;
+    opacity: 1;
+    margin-top: -38.5px;
+    margin-right: -0.5px;
+    padding-right: 5px;
+    float: right;
+    width: fit-content;
+    padding-left: 20px;
+    clip-path: polygon(20% 0, 100% 0%, 100% 100%, 0% 100%);
+    background-color: red;
+}
+.post:hover .discount{
+    opacity: 1;
+}
+.post:hover .price{
+    opacity: 0;
+}
+.dark-mode .discount{
+    color: rgb(50, 50, 50);
+}
+.dark-mode .category{
+    color: rgb(50, 50, 50);
+}
+.dark-mode .price {
+    color: rgb(50, 50, 50);
+}
+.type{
+    padding: 0px;
+    margin-top: -117.5px;
+    margin-bottom: 20px;
+}
+.type h6{
+    width: fit-content;
+    background-color: red;
+    color: white;
+    padding: 2px 10px;
+    border-radius: 5px;
+    font-size: 15px;
+    margin-bottom: -2.5px;
+}
+.dark-mode .type h6{
+    color: rgb(50, 50, 50);
+}
+.float-right{
+    font-size: 13px;
+    margin-top: -18px;
+    margin-left: 5px;
+    color: red;
+}
+.card-body{
+    width: 100%;
+    height: 40px;
+    margin-top: 100.5px;
+    margin-bottom: 0px;
+}
+.card-text p{
+    margin-top: -10px;
+    float: left;
+    font-size: 12px;  
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    -webkit-box-orient: vertical;
+    text-overflow: ellipsis;
+    overflow: hidden;
+}
+.dark-mode .card-text p{
+    color: white;
+}
+.card-model{
+    
+    margin-top: 87.5px;
+}
+.card-model h6{
+    width: fit-content;
+    background-color: red;
+    border-bottom-left-radius: 7.5px;
+    border-top-right-radius: 7.5px;
+    padding: 5px 8px;
+    font-size: 10px;
+    color: white;
+    margin-top: 1.5px;
+}
+.dark-mode .card-model h6{
+    color: rgb(50, 50, 50);
+}
+.card-model span{
+    margin-top: -25px;
+    color: red;
+    font-size: 10px;
+    margin-left: 144.5px;
+}
+
+.card-footer{
+    margin-top: 0px;
+    padding-top: 9px;
+    background-color: red;
+}
+.text-muted p{
+    margin-top: 7px;
+    font-size: 10px;
+    color: white;
+}
+.dark-mode .buy{
+    color: rgb(50, 50, 50);
+}
+.buy{
+    font-size: 12.5px;
+    margin-top: 7.75px;
+    margin-right: 2.5px;
+}
+.icon{
+    margin-left: 2.5px;
+}
+.card-footer div{
+    margin-top: -40px ;
+}
+.card-footer div a{
+    color: white;
+    font-size: 20px;
+}
+.dark-mode .text-muted p{
+    color: rgb(50, 50, 50);
+}
+.dark-mode .card-footer div a{
+    color: rgb(50, 50, 50);
+}
+.on-footer{
+    background-color: red;
+    margin-bottom: -140px;
+}
+.on-footer h5{
+    color: white;
+    font-size: 17.5px;
+}
+.dark-mode .on-footer h5{
+    color:  rgb(50, 50, 50);
+}
+.on-footer p{
+    color: white;
+}
+.dark-mode .on-footer p{
+    color:  rgb(50, 50, 50);
+}
+.col-6-img .phone{
+    margin-top: -10px;
+    
+}
+.col-6-img .phone  p{
+    font-size: 15px;
+    margin-bottom: 4px;
+}
+.col-6-img .phone p img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-right: 4px;
+}
+.address{
+    
+    margin-top: -10px;
+}
+.footer{
+    background-color: red;
+    height: 500px;
+}
+.footer .row-footer .col-12-footer img{
+    width: 500px;
+    height: 500px;
+    margin-bottom: -900px;
+}
+
+
+@media (max-width: 576px) {
+        .navbar{
+        background-color: red;
+        position: sticky;
+        top: 0px;
+        z-index: 1;
+        padding-top: 15px;
+        padding-bottom: 15px;
+       width: 102%;
+        }
+    .logo{
+        width: 150px;
+        height: 150px;
+        margin-bottom: -60px;
+        margin-top: -60px;
+        margin-left: -50px;
+    }
+    ul{
+        margin-top: 10px;
+    }
+    
+    .on-footer{
+        background-color: red;
+        margin-bottom: -140px;
+        width: 102%;
+    }
+    .footer{
+        background-color: red;
+        height: 500px;
+        width: 102%;
+    }
+}
+@media (min-width: 576px) and (max-width: 768px) {
+    
+    .logo{
+        width: 150px;
+        height: 150px;
+        margin-bottom: -60px;
+        margin-top: -60px;
+        margin-left: -50px;
+    }
+    ul{
+        margin-top: 10px;
+    }
+    
+}
+@media (min-width: 768px) and (max-width: 992px) {
+    
+    .logo{
+        width: 150px;
+        height: 150px;
+        margin-bottom: -60px;
+        margin-top: -60px;
+        margin-left: -50px;
+    }
+    ul{
+        margin-top: 10px;
+    }
+}
+@media (min-width: 992px) {
+    .bar-color{
+        display: none;
+    }
+    .logo{
+        width: 150px;
+        height: 150px;
+        margin-bottom: -60px;
+        margin-top: -60px;
+        margin-left: -50px;
+    }
+    ul{
+        margin-left: 50px;
+    }
+}
